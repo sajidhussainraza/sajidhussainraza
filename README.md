@@ -70,6 +70,14 @@ Web of Science Q1 paper on AI red teaming of LLM agents. Status: **in progress**
 </picture>
 </div>
 
+## Open to
+
+- Speaking and guest appearances (AI security, red teaming, digital forensics)
+- Corporate and university training
+- Collaboration on open-source AI security tools
+
+Contact: [info@cyberlegends.org](mailto:info@cyberlegends.org) | [cyberlegends.org](https://cyberlegends.org)
+
 ## Connect
 
 - Website: [cyberlegends.org](https://cyberlegends.org)
