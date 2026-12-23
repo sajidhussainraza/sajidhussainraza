@@ -3,7 +3,7 @@
 </div>
 
 AI Security Engineer and AI Red Teamer in Lahore, Pakistan, building open-source security tools for LLM agents, web applications and networks.
-Co-founder and Director of [Cyber Legends](https://cyberlegends.org) since 2013, and a university cybersecurity/computer science lecturer.
+Co-founder and Director of [Cyber Legends](https://cyberlegends.org) since 2013, and a university cybersecurity lecturer.
 I test AI systems the way attackers do, then turn findings into defensive tooling, training and guidance.
 
 <div align="center">
@@ -15,16 +15,18 @@ I test AI systems the way attackers do, then turn findings into defensive toolin
 
 </div>
 
-## What I build
+## Featured work
 
-| Tool | What it checks | Language | Repo |
-|---|---|---|---|
-| DNS Security Checker | DNS records and domain security posture | Python | [dns-security-checker](https://github.com/sajidhussainraza/dns-security-checker) |
-| MCP Server Security Auditor | MCP server definitions before an agent connects | Python | [mcp-server-security-auditor](https://github.com/sajidhussainraza/mcp-server-security-auditor) |
-| LLM Jailbreak Prompt Tester | Jailbreak resistance of LLM applications | Python | [llm-jailbreak-prompt-tester](https://github.com/sajidhussainraza/llm-jailbreak-prompt-tester) |
-| Agent Skill Security Scanner | Security risks in agent skills and tool definitions | Python | [agent-skill-security-scanner](https://github.com/sajidhussainraza/agent-skill-security-scanner) |
-| Prompt Injection Detector | Prompt injection patterns in user and retrieved content | Python | [prompt-injection-detector](https://github.com/sajidhussainraza/prompt-injection-detector) |
-| HTTP Security Headers Checker | HTTP security headers and hardening gaps | Python | [http-security-headers-checker](https://github.com/sajidhussainraza/http-security-headers-checker) |
+Open-source security tools, each linked to its repository:
+
+| Tool | What it checks | Language |
+|---|---|---|
+| [DNS Security Checker](https://github.com/sajidhussainraza/dns-security-checker) | DNS records and domain security posture | Python |
+| [MCP Server Security Auditor](https://github.com/sajidhussainraza/mcp-server-security-auditor) | MCP server definitions before an agent connects | Python |
+| [LLM Jailbreak Prompt Tester](https://github.com/sajidhussainraza/llm-jailbreak-prompt-tester) | Jailbreak resistance of LLM applications | Python |
+| [Agent Skill Security Scanner](https://github.com/sajidhussainraza/agent-skill-security-scanner) | Security risks in agent skills and tool definitions | Python |
+| [Prompt Injection Detector](https://github.com/sajidhussainraza/prompt-injection-detector) | Prompt injection patterns in user and retrieved content | Python |
+| [HTTP Security Headers Checker](https://github.com/sajidhussainraza/http-security-headers-checker) | HTTP security headers and hardening gaps | Python |
 
 ## Focus areas
 
@@ -41,21 +43,22 @@ I test AI systems the way attackers do, then turn findings into defensive toolin
 <img src="https://skillicons.dev/icons?i=python,linux,docker,git,github,githubactions,vscode,bash" alt="Python, Linux, Docker, Git, GitHub, GitHub Actions, VS Code, Bash"/>
 </div>
 
+## Work & Teaching
+
+- Co-founder and Director of [Cyber Legends](https://cyberlegends.org), Lahore, since 2013: cybersecurity trainings, services and solutions for students, professionals and organizations.
+- University lecturer in cybersecurity and computer science, teaching subjects including information security, databases and programming.
+- Trainer and mentor for ISC2, ISACA, EC-Council and CompTIA programs.
+- Training and mentoring focus: AI security and LLM red teaming, penetration testing, SOC operations, digital forensics and incident response.
+
 ## Credentials
 
 - Certifications: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)² Certified in Cybersecurity
 - Education: MS Computer Software Engineering, National Textile University
 - Award: Best Trainer Award
-- Trainer/mentor for ISC2, ISACA, EC-Council and CompTIA programs
-- University cybersecurity/computer science lecturer, Lahore
 
 ## Research
 
 Web of Science Q1 paper on AI red teaming of LLM agents. Status: **in progress** (not yet published).
-
-## Cyber Legends
-
-[Cyber Legends](https://cyberlegends.org) provides cybersecurity trainings, services and solutions from Lahore, Pakistan. I co-founded it in 2013 and serve as Director.
 
 ## GitHub stats
 
@@ -64,11 +67,6 @@ Web of Science Q1 paper on AI red teaming of LLM agents. Status: **in progress**
 <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&theme=tokyonight&hide_border=true"/>
 <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&theme=default&hide_border=true"/>
 <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&hide_border=true"/>
-</picture>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidhussainraza&layout=compact&theme=tokyonight&hide_border=true"/>
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidhussainraza&layout=compact&theme=default&hide_border=true"/>
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidhussainraza&layout=compact&hide_border=true"/>
 </picture>
 </div>
 
