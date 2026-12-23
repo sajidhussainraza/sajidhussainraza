@@ -41,7 +41,7 @@
 - LLM agents کی AI red teaming
 - OWASP LLM Top 10 اور MITRE ATLAS
 - PyRIT پر مبنی مخالفانہ جانچ
-- دفاعی آڈٹنگ: سیکیورٹی ہیڈرز، JWT، فشنگ کا تجزیہ
+- دفاعی آڈٹنگ: [سیکیورٹی ہیڈرز](https://github.com/sajidhussainraza/http-security-headers-checker)، [JWT جانچ](https://github.com/sajidhussainraza/jwt-security-inspector)، [فشنگ URL کا تجزیہ](https://github.com/sajidhussainraza/phishing-url-analyzer)
 - AI رسک اور GRC
 - ڈیجیٹل فارنزکس
 
@@ -63,10 +63,6 @@
 - سرٹیفیکیشنز: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)2 CC ((ISC)² Certified in Cybersecurity)
 - تعلیم: MS Computer Software Engineering, National Textile University
 - ایوارڈ: Best Trainer Award
-
-## تحقیق
-
-LLM agents کی AI red teaming پر Web of Science Q1 مقالہ۔ حالت: **جاری ہے** (ابھی شائع نہیں ہوا)۔
 
 ## GitHub اعداد و شمار
 

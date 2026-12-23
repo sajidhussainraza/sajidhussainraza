@@ -8,8 +8,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:002e5b,100:F9A61A&text=Sajid%20Hussain%20Raza&fontSize=42&fontColor=ffffff&desc=AI%20Security%20Engineer%20%7C%20AI%20Red%20Teamer&descSize=18&descAlignY=62" alt="Sajid Hussain Raza, AI Security Engineer and AI Red Teamer, profile banner" width="100%"/>
 </div>
 
-AI Security Engineer and AI Red Teamer in Lahore, Pakistan, building open-source security tools for LLM agents, web applications and networks.
-Co-founder and Director of [Cyber Legends](https://cyberlegends.org) since 2013, and a university cybersecurity lecturer.
+AI Security Engineer & Red Teamer | Co-founder @ Cyber Legends | Open-source security tools for LLM agents
+
+Based in Lahore, Pakistan. Co-founder and Director of [Cyber Legends](https://cyberlegends.org) since 2013, and a university cybersecurity lecturer in Lahore.
 I test AI systems the way attackers do, then turn findings into defensive tooling, training and guidance.
 
 <div align="center">
@@ -39,7 +40,7 @@ Open-source security tools, each linked to its repository:
 - AI red teaming of LLM agents
 - OWASP LLM Top 10 and MITRE ATLAS
 - PyRIT-based adversarial testing
-- Defensive auditing: security headers, JWT, phishing analysis
+- Defensive auditing: [security headers](https://github.com/sajidhussainraza/http-security-headers-checker), [JWT inspection](https://github.com/sajidhussainraza/jwt-security-inspector), [phishing URL analysis](https://github.com/sajidhussainraza/phishing-url-analyzer)
 - AI risk and GRC
 - Digital forensics
 
@@ -52,7 +53,7 @@ Open-source security tools, each linked to its repository:
 ## Work & Teaching
 
 - Co-founder and Director of [Cyber Legends](https://cyberlegends.org), Lahore, since 2013: cybersecurity trainings, services and solutions for students, professionals and organizations.
-- University lecturer in cybersecurity and computer science, teaching subjects including information security, databases and programming.
+- University cybersecurity lecturer, Lahore, teaching subjects including information security, databases and programming.
 - Trainer and mentor for ISC2, ISACA, EC-Council and CompTIA programs.
 - Training and mentoring focus: AI security and LLM red teaming, penetration testing, SOC operations, digital forensics and incident response.
 
@@ -61,10 +62,6 @@ Open-source security tools, each linked to its repository:
 - Certifications: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)² Certified in Cybersecurity
 - Education: MS Computer Software Engineering, National Textile University
 - Award: Best Trainer Award
-
-## Research
-
-Web of Science Q1 paper on AI red teaming of LLM agents. Status: **in progress** (not yet published).
 
 ## GitHub stats
 
