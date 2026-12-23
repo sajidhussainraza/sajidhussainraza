@@ -24,8 +24,6 @@ I test AI systems the way attackers do, then turn findings into defensive toolin
 | LLM Jailbreak Prompt Tester | Jailbreak resistance of LLM applications | Python | [llm-jailbreak-prompt-tester](https://github.com/sajidhussainraza/llm-jailbreak-prompt-tester) |
 | Agent Skill Security Scanner | Security risks in agent skills and tool definitions | Python | [agent-skill-security-scanner](https://github.com/sajidhussainraza/agent-skill-security-scanner) |
 | Prompt Injection Detector | Prompt injection patterns in user and retrieved content | Python | [prompt-injection-detector](https://github.com/sajidhussainraza/prompt-injection-detector) |
-| JWT Security Inspector | JWT structure, claims and common weaknesses | Python | [jwt-security-inspector](https://github.com/sajidhussainraza/jwt-security-inspector) |
-| Phishing URL Analyzer | Phishing indicators in URLs | Python | [phishing-url-analyzer](https://github.com/sajidhussainraza/phishing-url-analyzer) |
 | HTTP Security Headers Checker | HTTP security headers and hardening gaps | Python | [http-security-headers-checker](https://github.com/sajidhussainraza/http-security-headers-checker) |
 
 ## Focus areas
@@ -45,7 +43,7 @@ I test AI systems the way attackers do, then turn findings into defensive toolin
 
 ## Credentials
 
-- Certifications: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)2 Certified in Cybersecurity
+- Certifications: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)² Certified in Cybersecurity
 - Education: MS Computer Software Engineering, National Textile University
 - Award: Best Trainer Award
 - Trainer/mentor for ISC2, ISACA, EC-Council and CompTIA programs
