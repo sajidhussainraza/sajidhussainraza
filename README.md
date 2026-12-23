@@ -1,5 +1,11 @@
+<div align="right">
+
+[English](README.md) | [اردو](README.ur.md)
+
+</div>
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:002e5b,100:F9A61A&text=Sajid%20Hussain%20Raza&fontSize=42&fontColor=ffffff&desc=AI%20Security%20Engineer%20%7C%20AI%20Red%20Teamer&descSize=18&descAlignY=62" alt="Sajid Hussain Raza banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:002e5b,100:F9A61A&text=Sajid%20Hussain%20Raza&fontSize=42&fontColor=ffffff&desc=AI%20Security%20Engineer%20%7C%20AI%20Red%20Teamer&descSize=18&descAlignY=62" alt="Sajid Hussain Raza, AI Security Engineer and AI Red Teamer, profile banner" width="100%"/>
 </div>
 
 AI Security Engineer and AI Red Teamer in Lahore, Pakistan, building open-source security tools for LLM agents, web applications and networks.
@@ -8,10 +14,10 @@ I test AI systems the way attackers do, then turn findings into defensive toolin
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-cyberlegends.org-002e5b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cyberlegends.org)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sajid%20Hussain%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-hussain-raza/)
-[![Email](https://img.shields.io/badge/Email-info%40cyberlegends.org-F9A61A?style=for-the-badge&logo=gmail&logoColor=002e5b)](mailto:info@cyberlegends.org)
-[![Followers](https://img.shields.io/github/followers/sajidhussainraza?style=for-the-badge&logo=github&label=Followers&color=002e5b)](https://github.com/sajidhussainraza?tab=followers)
+[![Cyber Legends website: cyberlegends.org](https://img.shields.io/badge/Website-cyberlegends.org-002e5b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cyberlegends.org)
+[![Sajid Hussain Raza on LinkedIn](https://img.shields.io/badge/LinkedIn-Sajid%20Hussain%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-hussain-raza/)
+[![Email Sajid Hussain Raza at info@cyberlegends.org](https://img.shields.io/badge/Email-info%40cyberlegends.org-F9A61A?style=for-the-badge&logo=gmail&logoColor=002e5b)](mailto:info@cyberlegends.org)
+[![GitHub followers of sajidhussainraza](https://img.shields.io/github/followers/sajidhussainraza?style=for-the-badge&logo=github&label=Followers&color=002e5b)](https://github.com/sajidhussainraza?tab=followers)
 
 </div>
 
@@ -66,7 +72,7 @@ Web of Science Q1 paper on AI red teaming of LLM agents. Status: **in progress**
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&theme=tokyonight&hide_border=true"/>
 <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&theme=default&hide_border=true"/>
-<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&hide_border=true"/>
+<img alt="GitHub statistics for sajidhussainraza" src="https://github-readme-stats.vercel.app/api?username=sajidhussainraza&show_icons=true&hide_border=true"/>
 </picture>
 </div>
 
