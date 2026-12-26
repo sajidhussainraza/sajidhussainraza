@@ -67,7 +67,7 @@ Open-source security tools, each linked to its repository:
 
 ## Credentials
 
-- Certifications: CHFI, ICSI CNSS, Aviatrix ACE, (ISC)² Certified in Cybersecurity
+- Certifications: CEH v10, CHFI, ICSI CNSS, Aviatrix ACE, (ISC)² Certified in Cybersecurity
 - Education: MS Computer Software Engineering, National Textile University
 - Award: Best Trainer Award
 
